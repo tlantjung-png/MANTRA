@@ -10,6 +10,7 @@
 | `check-work` | Independently verify completed work by reconstructing the request, inspecting the current state, selecting the narrowest relevant evidence, running the available checks, and reducing all check results into one structured verdict. |
 | `code-review` | Perform a strict maintainability and structural-quality review focused on correctness risks, lifecycle, boundaries, duplication, code growth, and the model-visible surface, reporting evidence-backed findings. |
 | `commit-message` | Derive a conventional commit message from the actual staged or working-tree change while keeping unrelated concerns separate. |
+| `competitor-page-audit` | Fetch a small set of operator-supplied pages, extract readable main content, record headings, structure, length, and out-of-date or thin subtopics, then report a comparison table and a short gap list grounded only in fetched text. |
 | `compress-output` | Use the console's bounded tools (read_file with caps, list_dir, search_code, the paged diff renderer) instead of raw file dumps, ls, grep, or git diff when the result would be large. Compression at the source keeps the context window small and the model focused on the relevant signal. |
 | `context-handoff` | Preserve task context across compaction by recording verified state in workspace memory or a continuation brief, then reconstructing it before resuming. |
 | `copy` | Write short standalone marketing copy such as a headline, caption, subject line, or call to action from supported facts. |
@@ -42,6 +43,7 @@
 | `performance-audit` | Find measurable performance bottlenecks, blocking work, repeated scans, unbounded growth, and memory or I/O waste without micro-optimizing unmeasured paths. |
 | `plan` | Produce a self-contained, actionable implementation plan with architecture, exact paths, bite-sized test-first tasks, risks, and final verification without implementing it. |
 | `pr` | Manage the full pull-request lifecycle through the repository's approved GitHub integration, including review comments, CI, synchronization, stacked PRs, and explicit merge approval. |
+| `publish-prep` | From an approved draft, prepare a title, description, URL slug, internal link suggestions, and structured markup suggestions, verifying each against the actual draft and workspace without publishing automatically. |
 | `recall` | Retrieve targeted knowledge from workspace memory, the known-failure registry, session records, and the skill catalog. Use at task start, before decisions, after long sessions, or when a subagent left durable context. |
 | `refine` | Convert completed work into durable memory or skill improvements through an evidence-backed, reversible checkpoint and an honest nothing-to-save outcome. |
 | `security-audit` | Perform an evidence-backed vulnerability review covering secrets, injection, authorization, unsafe defaults, deserialization, sensitive output, and visible dependency risk. |
@@ -58,6 +60,7 @@
 | `update-memory` | Preserve verified facts that will matter in later sessions in the workspace memory ledger, without duplicating or retaining stale entries. |
 | `update-taste` | Maintain concise durable coding and documentation conventions in the repo (knowledge/known-failures.md and AGENTS.md) without inventing one-off preferences. |
 | `vault` | Check whether a workspace has an external integrity verifier and report its scope; this MANTRA build does not ship vault tooling. |
+| `voice-rules` | Apply documented voice and tone rules to a draft, checking each edit against the actual rules and preserving meaning, terminology, and facts. |
 | `web-api-integration` | Integrate a web data endpoint into project code: inspect the project, find configuration and client layer, define minimal request and response shapes, add validation and bounds, and write offline tests with a fake transport before running the relevant test command. |
 | `web-research-brief` | Write a short sourced brief on a topic: find candidate pages with the web search tool or operator-supplied URLs, fetch and extract readable text, audit claims, and end with a plain-language summary listing sources. |
 | `workflow` | Choose the relevant installed skill or ordered skill bundle for an ambiguous request, using the catalog and the user's actual goal. |

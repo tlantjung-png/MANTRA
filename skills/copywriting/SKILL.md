@@ -15,6 +15,9 @@ existing prose without changing its message, use `humanize`.
 
 ## Procedure
 
+0. If `<workspace>/.mantra/voice.md` exists, read it first and conform to its
+   audience, tone, preferred words, banned clichés, and sentence-length
+   rules. If it does not exist, do not invent one or guess a voice.
 1. Identify the audience, offer, channel, desired action, voice, length, and
    factual support in the brief. Ask only for a missing fact that would change
    the claim or call to action; otherwise state a conservative assumption.
@@ -28,10 +31,16 @@ existing prose without changing its message, use `humanize`.
 5. Read the result aloud for natural rhythm. Cut generic praise, repeated
    formulas, forced slang, and unnecessary calls to action. Produce variants
    only when they serve different audiences, channels, or useful angles.
+6. Run an anti-generic pass. Cut repeated structures across sentences and
+   variants, empty intensifiers that add no meaning, and any claim, figure,
+   or guarantee the brief does not support. Replace these with supported,
+   specific wording or remove them; do not swap one cliché for another.
 
 ## Verification
 
-Deliver copy in the requested format. Briefly state any material assumption or
+Deliver copy in the requested format. Confirm the stored voice guide, when
+present, was followed. Confirm no repeated structures, empty intensifiers, or
+unsupported claims remain. Briefly state any material assumption or
 unverified claim that the user must supply before publishing.
 
 ## Boundaries

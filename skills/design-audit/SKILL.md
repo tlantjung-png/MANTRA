@@ -35,12 +35,28 @@ audit is generic, deterministic, and free of brands or paid services.
 5. Write the report to `<workspace>/.mantra/design-audit.md` with a
    table: Page | Finding | Evidence | Status | Recommended action.
 
+## Interpretation Limits
+
+- Structural signals alone are not proof of a good design. The presence of
+  linked stylesheets, inline styles, or dimensioned images says nothing about
+  hierarchy, spacing rhythm, purposeful color, content quality, or contrast.
+  Never call a page well designed from structural signals by themselves.
+- Keep rendered checks separate from structural checks. Record structural
+  findings and visual (rendered) findings in distinct groups; never merge a
+  structural observation with a visual verdict, and never infer one from the
+  other.
+- Each finding must be backed by evidence: the specific measurement or
+  observed behavior that produced it, plus how it was confirmed. A rule id or
+  a tool label is not evidence. If evidence cannot be cited, mark the finding
+  UNVERIFIED and do not recommend an action from it.
+
 ## Verification
 
 Every finding in the report has a status; every CONFIRMED finding has a
 checked evidence line; recommendations contain no unsupported claims
 (re-check with `claim_audit`); when the visual section is missing, the
-report says why.
+report says why. Structural and rendered findings are reported separately,
+and no finding rests on structural signals alone.
 
 ## Boundaries
 

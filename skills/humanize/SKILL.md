@@ -50,6 +50,14 @@ those to focus the read-through, then set them aside while rewriting.
 Never report a detector score or a percentage. `prose_audit` counts patterns;
 it does not measure authorship.
 
+### 0a. Check for a Stored Voice Guide
+
+If `<workspace>/.mantra/voice.md` exists, read it before rewriting and conform
+to its audience, tone, preferred words, banned clichés, and sentence-length
+rules. Treat it as an operator-approved constraint, alongside the writer's own
+voice inferred from the source. If the file does not exist, do not invent one
+and do not guess a voice from an absent guide.
+
 ### 1. Diagnose the Source
 
 Before rewriting, identify:
@@ -232,6 +240,9 @@ Before delivery, verify:
 - references and citations are preserved
 - tone matches the intended audience
 - style is natural without being artificially "messy"
+- anti-generic check: no repeated sentence or paragraph structures added by
+  the rewrite, no empty intensifiers used as emphasis without content, and
+  no new claim, number, or certainty that the source does not support
 - no detector-score promise is made
 
 ## Style Guardrails
@@ -286,6 +297,8 @@ Quality is judged by:
 - appropriate specificity
 - absence of unnecessary template language
 - absence of invented material
+- anti-generic pass: repeated structures, empty intensifiers, and
+  unsupported claims were checked and removed where found
 
 Re-run `prose_audit` on the rewrite. A remaining finding is acceptable when the phrase is genuinely right for the context; report the reason briefly rather than editing the text until the count is zero. Never use a detector percentage as the definition of success.
 

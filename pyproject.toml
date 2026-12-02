@@ -31,7 +31,7 @@ include-package-data = true
 # data-files installs each matched file by basename into its key's folder.
 # A single skills-wide glob would collapse all skill manifests into one
 # SKILL.md, so every skill needs its own destination key.
-"skills" = ["skills/INDEX.md"]
+"skills" = ["skills/INDEX.md", "skills/BUNDLES.md"]
 "skills/adopt-workspace" = ["skills/adopt-workspace/SKILL.md"]
 "skills/analytics" = ["skills/analytics/SKILL.md"]
 "skills/api-endpoint" = ["skills/api-endpoint/SKILL.md"]
@@ -39,6 +39,7 @@ include-package-data = true
 "skills/check-work" = ["skills/check-work/SKILL.md"]
 "skills/code-review" = ["skills/code-review/SKILL.md"]
 "skills/commit-message" = ["skills/commit-message/SKILL.md"]
+"skills/competitor-page-audit" = ["skills/competitor-page-audit/SKILL.md"]
 "skills/compress-output" = ["skills/compress-output/SKILL.md"]
 "skills/context-handoff" = ["skills/context-handoff/SKILL.md"]
 "skills/copy" = ["skills/copy/SKILL.md"]
@@ -71,6 +72,7 @@ include-package-data = true
 "skills/performance-audit" = ["skills/performance-audit/SKILL.md"]
 "skills/plan" = ["skills/plan/SKILL.md"]
 "skills/pr" = ["skills/pr/SKILL.md"]
+"skills/publish-prep" = ["skills/publish-prep/SKILL.md"]
 "skills/recall" = ["skills/recall/SKILL.md"]
 "skills/refine" = ["skills/refine/SKILL.md"]
 "skills/search-workflow" = ["skills/search-workflow/SKILL.md"]
@@ -88,6 +90,7 @@ include-package-data = true
 "skills/update-memory" = ["skills/update-memory/SKILL.md"]
 "skills/update-taste" = ["skills/update-taste/SKILL.md"]
 "skills/vault" = ["skills/vault/SKILL.md"]
+"skills/voice-rules" = ["skills/voice-rules/SKILL.md"]
 "skills/web-api-integration" = ["skills/web-api-integration/SKILL.md"]
 "skills/web-research-brief" = ["skills/web-research-brief/SKILL.md"]
 "skills/workflow" = ["skills/workflow/SKILL.md"]

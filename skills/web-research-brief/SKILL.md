@@ -31,17 +31,28 @@ or when the operator supplies URLs to read.
 5. Draft the brief by mapping every statement to a passage in the fetched
    text. Run the claim audit tool on the draft and drop or mark any claim
    it flags that cannot be backed by a passage.
+5a. Cross-source validation: for every number, date, quote, and claim in the
+   draft, confirm that at least one fetched source directly supports it.
+   Where more than one source covers the same figure or claim, compare the
+   sources and report any disagreement instead of silently choosing one.
+   Attribute single-source claims to that source.
+5b. Save the exact source snapshot used, so the brief is reproducible: under
+   a stable key in `<workspace>/.mantra/web-research-brief/`, record for each
+   source a short verbatim quotation, the page address, and the fetch date.
+   Keep quotations bounded in length and never paraphrase inside them.
 6. Finish with a plain-language summary, a short list of findings, and a
    source list that gives each page URL together with the claims it
    supports. Include only pages that were actually fetched and read.
 
 ## Verification
 
-Every figure and claim traces to a passage in fetched text. The claim audit
-tool has been run on the draft and no unsupported claim remains. The source
-list contains only pages that were fetched, and the plain-language summary
-matches the evidence rather than adding a conclusion the sources do not
-make.
+Every figure and claim traces to a passage in fetched text, and each one has
+been checked across the sources that cover it, with disagreements reported.
+The claim audit tool has been run on the draft and no unsupported claim
+remains. A bounded snapshot of short verbatim evidence with each page address
+and fetch date exists under the hidden workspace folder. The source list
+contains only pages that were fetched, and the plain-language summary matches
+the evidence rather than adding a conclusion the sources do not make.
 
 ## Boundaries
 

@@ -20,6 +20,33 @@ Use for architecture, component, dependency, lifecycle, or data-flow visualizati
 5. Produce an offline self-contained artifact with clear direction and labels.
 6. Render or inspect the result and correct overlap, clipping, and misleading arrows.
 
+## Diagram Types and Selection
+
+Pick the smallest type that answers the reader's question; do not combine types without a reason.
+
+| Type | Use when | Shows |
+|---|---|---|
+| Flow | A value or request moves through steps | Nodes are steps, edges are movement or order |
+| Sequence | Order matters and participants exchange messages over time | Participants as columns, messages as time-ordered arrows |
+| Architecture | Boundaries, ownership, and dependencies matter | Components grouped by owner, edges are allowed dependencies |
+| Data model | Entities and their relationships or cardinality matter | Entities, attributes, relationships |
+| Timeline | Events are ordered by time or duration | A time axis with milestones |
+| Decision tree | A choice has branching conditions and outcomes | Branch nodes are conditions, leaves are outcomes |
+
+Selection rules:
+
+- "What happens next?" -> flow.
+- "Who calls whom, and in what order?" -> sequence.
+- "What owns what, and what may depend on what?" -> architecture.
+- "What data exists, and how is it related?" -> data model.
+- "When did or will this happen?" -> timeline.
+- "Which branch applies?" -> decision tree.
+- Never pick a type because it is familiar; match it to the question actually asked.
+
+## Truthfulness Check
+
+Before delivering, re-read the source and verify that every node exists, every edge is a real relationship, the direction matches actual control or data flow, and labels match the names used in the system. If a relationship cannot be confirmed, omit it or mark it explicitly as unverified rather than drawing it as fact. A proposal must never be drawn as current state.
+
 ## Verification
 
 Confirm that every node and edge exists in the source, labels are legible, ownership is clear, and the artifact works without external dependencies.

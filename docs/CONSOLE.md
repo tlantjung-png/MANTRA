@@ -42,6 +42,8 @@ The session keeps a checklist that the agent grows and drains from inside the co
 
 The bundled procedures include three for web work: one produces a short sourced brief from fetched pages, one compares a page against a saved snapshot to report meaningful changes, and one guides integrating a web data endpoint into project code. They rely on the ordinary tools and do not add dependencies.
 
+Writing procedures can read a durable voice file under the hidden workspace state folder. It records audience, tone, preferred wording, banned clichés, and short examples. It is created only from operator input or approved existing text, never invented. An ordered bundle chains the research, page comparison, diagram, voice, rewriting, verification, and publish-preparation procedures into one repeatable content workflow; changing the starting topic reruns the chain.
+
 Skill attachment appends procedure text to the prompt for the current turn. Automatic routing can attach a matching skill without being asked, subject to confidence and margin thresholds and to flags that disable automatic attachment or bundle launching. Automatically attached skills are detached when their turn ends. Bundles launch as ordered steps, attaching each skill in turn and restoring the previous attachment afterward; they are the one sequencing primitive.
 
 Automatic compaction summarizes the conversation through the language-model client when the token threshold is exceeded, replacing the body with a summary while preserving the system prompt.

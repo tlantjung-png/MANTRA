@@ -778,7 +778,9 @@ def test_every_shipped_skill_has_a_data_files_destination() -> None:
     with open(os.path.join(root, "pyproject.toml"), "r", encoding="utf-8") as handle:
         manifest = handle.read()
     assert "skills/*/SKILL.md" not in manifest
-    assert '"skills" = ["skills/INDEX.md"]' in manifest
+    assert '"skills" = [' in manifest
+    assert '"skills/INDEX.md"' in manifest
+    assert '"skills/BUNDLES.md"' in manifest
     directory = os.path.join(root, "skills")
     names = [
         name

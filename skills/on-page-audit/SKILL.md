@@ -36,12 +36,35 @@ brands or paid data.
 5. Write the report to `<workspace>/.mantra/on-page-audit.md` with a
    table: Page | Finding | Evidence | Status | Recommended action.
 
+## Additional On-Page Checks
+
+Beyond the tool's existing signals, inspect and report the following with
+evidence:
+
+- Title: present, unique, describes the page's main subject, and is not
+  truncated in typical result previews. Cite the exact title text.
+- Meta description: present, summarizes the page, and matches visible content.
+  Cite the exact description text.
+- URL slug: short, readable, hyphen-separated, contains the page's main topic,
+  and avoids random identifiers or dates unless essential. Cite the exact slug.
+- Internal links: link text is descriptive rather than bare or generic, targets
+  exist and are reachable, and the page links to its own related content. Cite
+  examples of good and weak link text and their targets.
+- Structured markup: any embedded structured data is present, valid, and
+  describes content that actually appears on the page, with no invented or
+  mismatched fields. Cite the markup block and the content it corresponds to.
+
+Treat each as a signal to verify, not a verdict: label CONFIRMED, SUSPECTED, or
+UNVERIFIED and cite exact evidence from the live page. Add these rows to the
+report table alongside the tool's findings.
+
 ## Verification
 
 Every finding in the report has a status; every CONFIRMED finding has a
 checked evidence line; recommendations contain no unsupported claims
 (re-check with `claim_audit`); when comparing, both pages are named in
-the report.
+the report. The additional checks above each carry cited evidence from the
+live page.
 
 ## Boundaries
 
